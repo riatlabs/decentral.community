@@ -71,7 +71,7 @@ Presentation topics may include:
 ## Format
 Talks are expected to be technical and no more than 20-25 min long. Total time
 with Q&A and moderation should stay under 30 min.\
-Speakers may submit multiple talks.
+As per FOSDEM guidelines, speakers may submit a maximum of 2 talks per devroom.
 
 ## Requirements
 All talks should be held in English.\
