@@ -5,6 +5,19 @@ nav_title: FOSDEM2027
 permalink: /FOSDEM2027/
 ---
 
+Submissions are now closed. The devroom will take place at room [H.2215
+(Ferrer)](https://nav.fosdem.org/l/h2215/) on Sunday, January 31st 2027 from
+9:00 to 17:00 (CET).
+
+Full schedule at: [https://fosdem.org/2027/schedule/track/decentralized-internet-and-privacy/](https://fosdem.org/2027/schedule/track/decentralized-internet-and-privacy/)
+
+You may read our Call for Participation down bellow to get a good grasp of the
+themes that will be discussed throughout the day. We encourage everyone to join
+us either on-site or remotely through the FOSDEM live stream.
+
+## Contacts
+Email: decentralized-internet-and-privacy-devroom-manager at fosdem.org
+
 # Call for Participation
 The Internet landscape is ever more firmly on its course towards
 surveillance and centralization. A handful of cloud and CDN providers
@@ -96,5 +109,5 @@ resources for the talk.
 ## Key dates
 - Submission deadline: 2 December 2026 23:59 CET
 - Announcement of selected talks: 7 December 2026
-- Slides submission deadline: 24 January 2027 23:59 CET
+- Slides submission deadline: 29 January 2027 13:00 CET
 - Devroom day: 31 January 2027 9:00-17:00 CET

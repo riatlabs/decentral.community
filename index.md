@@ -32,7 +32,6 @@ Check out the content at our FOSDEM pages: [FOSDEM2026](/FOSDEM2026/)
 [FOSDEM2027](/FOSDEM2027/)
 
 # Open Calls
-* [FOSDEM 2027](/FOSDEM2027/), deadline: December 2nd 2026 23:59 CET
 * [decentral.community at 40C3](https://pretalx.riat.at/40c3/cfp), deadline: December 19th 2026 23:50 CET
 
 # contacts
